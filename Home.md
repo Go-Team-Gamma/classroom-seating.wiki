@@ -1,0 +1,1 @@
+This application allows teachers to create classroom seating plans.
